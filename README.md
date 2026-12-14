@@ -15,6 +15,8 @@ npm install
 npm run dev
 ```
 
-## Production Build & GitHub Pages
+## Cloudflare Pages Deployment
 
-`npm run build` outputs the static site into `docs/` with relative `./` paths for direct GitHub Pages hosting (`main` branch → `/docs`).
+Connect this repository in Cloudflare Pages with:
+- **Build command:** `npm run build`
+- **Build output directory:** `dist`
